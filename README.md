@@ -1,2 +1,2 @@
 # wexp_dev
-Some Windows Exploit Dev codes
+Windows x86 application exploit code - OSED practice
